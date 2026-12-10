@@ -1,21 +1,23 @@
 ## 👋 Olá, eu sou o Gustavo Padilha
 
-### 🚀 Desenvolvedor Full Stack | Python • FastAPI • Flask • Django • JavaScript
+### 🚀 Desenvolvedor Full Stack | Python • JavaScript • FastAPI • Django • Flask
 
-Construo sistemas completos, do banco de dados à tela. Na [TargetData](https://www.solucoesparadados.com.br/) trabalho em produtos de dados para consultas cadastrais e de compliance: as APIs que consultam as fontes de dados, a biblioteca compartilhada que padroniza esses dados, o painel web que o cliente usa e os relatórios em PDF que ele baixa. Por fora, desenvolvo software sob medida para pequenos negócios.
+Sou desenvolvedor full stack e cuido de um produto do começo ao fim: modelo o banco de dados, escrevo a API, construo a tela que o usuário usa e coloco tudo no ar. Na [TargetData](https://www.solucoesparadados.com.br/) atuo em todas as camadas dos produtos de consulta cadastral e de compliance: integro fontes de dados externas em APIs FastAPI, mantenho a biblioteca Python que padroniza esses dados, desenvolvo as telas do painel web em Flask e Jinja e gero os relatórios em PDF que o cliente baixa. Por fora, desenvolvo sistemas sob medida para pequenos negócios, de lojas virtuais a sistemas de atendimento.
 
-- **Front-end:** HTML, CSS, JavaScript, TypeScript, Jinja, Bootstrap
-- **Back-end:** Python, FastAPI, Flask, Django, Celery, APIs REST
-- **Dados:** MongoDB, OpenSearch, Redis, PostgreSQL, SQLite, pandas
-- **DevOps:** Docker, Caddy, GitHub Actions
-- **Testes:** pytest, ruff
+- **Front-end:** HTML, CSS, JavaScript, TypeScript, Jinja, Bootstrap, layouts responsivos e componentes reutilizáveis
+- **Back-end:** Python, FastAPI, Flask, Django, Celery, APIs REST, autenticação e integração com APIs de terceiros
+- **Dados:** MongoDB, PostgreSQL, SQLite, Redis, OpenSearch, pandas
+- **Infra e entrega:** Docker, Caddy, GitHub Actions, Git
+- **Qualidade:** pytest, ruff, revisão de código
 
 ### 🛠️ O que eu faço
 
-- Aplicações web de ponta a ponta: APIs, painéis administrativos, lojas virtuais e dashboards
-- Processamento e enriquecimento de grandes bases de dados em lote
-- Relatórios em PDF com ReportLab
-- Automação do meu fluxo de trabalho com agentes de IA (Claude Code)
+- **Produto completo, do banco à tela:** modelo de dados, API, interface e deploy, mantendo o sistema em produção
+- **Telas e painéis web:** painéis para o cliente e administrativos, lojas virtuais e dashboards, pensados para quem usa
+- **APIs e integrações:** APIs REST com FastAPI, Flask e Django, conectadas a fornecedores de dados, pagamentos e serviços externos
+- **Dados em volume:** processamento e enriquecimento de grandes bases de dados em lote
+- **Relatórios em PDF:** documentos gerados a partir dos dados com ReportLab
+- **Produtividade com IA:** agentes de IA (Claude Code) no meu fluxo de desenvolvimento, revisão e testes
 
 ### 📫 Contato
 
