@@ -15,8 +15,7 @@ Construo sistemas completos, do banco de dados à tela. Na [TargetData](https://
 - Aplicações web de ponta a ponta: APIs, painéis administrativos, lojas virtuais e dashboards
 - Processamento e enriquecimento de grandes bases de dados em lote
 - Relatórios em PDF com ReportLab
-- Automação do meu fluxo de trabalho com agentes de IA (Claude Code)
-
+- Automação do meu fluxo de trabalho com agentes de IA (Engenharia de IA)
 ### 📫 Contato
 
 - [LinkedIn](https://www.linkedin.com/in/gustavo-padilha-8b8a511b6/)
